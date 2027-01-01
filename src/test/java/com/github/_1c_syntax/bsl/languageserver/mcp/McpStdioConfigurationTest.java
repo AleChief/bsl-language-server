@@ -105,7 +105,6 @@ class McpStdioConfigurationTest {
       sessionTransport.set(transport);
       return mock(McpServerSession.class);
     });
-    provider.openSession();
 
     var threads = 8;
     var messagesPerThread = 200;
